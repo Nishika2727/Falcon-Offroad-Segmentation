@@ -1,0 +1,13 @@
+# Ignore the massive dataset folder
+data/
+
+# Ignore Python's temporary processing files
+__pycache__/
+*.pyc
+
+# Ignore large model files
+*.pth
+*.h5
+
+# Ignore local environment settings
+.env
